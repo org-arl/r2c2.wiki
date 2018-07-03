@@ -3,7 +3,7 @@ These guidelines are a collection of best practices and conventions for ROS. It 
 
 ## Coding Guidelines
 
-Coding style is important. A clean, consistent style leads to code that is more readable, debuggable, and maintainable. These are guidelines, **not rules**. When deviating from the guidelines given here, just be sure to consider your options carefully, and to document your reasoning, in the code. Above all else, be **consistent. ** 
+Coding style is important. A clean, consistent style leads to code that is more readable, debuggable, and maintainable. These are guidelines, **not rules**. When deviating from the guidelines given here, just be sure to consider your options carefully, and to document your reasoning, in the code. Above all else, be **consistent**.
 
 - Python code should follow [PEP 8](https://www.python.org/dev/peps/pep-0008/). A quick summary of PEP 8 is: 
   - `package_name`

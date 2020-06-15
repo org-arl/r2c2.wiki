@@ -41,9 +41,10 @@ References:
 
 ## Ubuntu distros
 
-| Ubuntu version | Ubuntu codename  | EOL        | Based on Debian version | Debian codename |
-|----------------|------------------|------------|-------------------------|-----------------|
-| 20.04 LTS      | Focal Fossa      | April 2025 | 10                      | Buster          |    
-| 18.04 LTS      | Bionic Beaver    | April 2023 | 9                       | Stretch         |
-| 14.04 LTS      | Trusty Tahr      | April 2022 | 8                       | Jessie          |
-| 12.04 LTS      | Precise Pangolin | April 2017 | 7                       | Wheezy          |
+| Ubuntu version | Ubuntu codename  | End of Standard Support | EOL        | Based on Debian version | Debian codename |
+|----------------|------------------|-------------------------|------------|-------------------------|-------------------|
+| 20.04 LTS      | Focal Fossa      | April 2025              | TBA        | 11                      | Bullseye          |    
+| 18.04 LTS      | Bionic Beaver    | April 2023              | April 2028 | 10                      | Buster         |
+| 16.04 LTS      | Xenial Xerus     | April 2021              | April 2024 | 9                       | Stretch
+| 14.04 LTS      | Trusty Tahr      | April 2019              | April 2022 | 8                       | Jessie          |
+| 12.04 LTS      | Precise Pangolin |                         | April 2017 | 7                       | Wheezy          |

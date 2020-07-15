@@ -8,8 +8,8 @@
 
 The following pre-requisites are for the guest OS (running on VirtualBox via Vagrant). This assumes that the host OS has already been set up successfully.
 
-* Unity Hub
-    * Download:
+* Unity
+    * Download Unity Hub:
         * Link: https://unity3d.com/get-unity/download
         * Alternate download method: `wget https://public-cdn.cloud.unity3d.com/hub/prod/UnityHub.AppImage`
     * Make the downloaded file executable: `chmod +x UnityHub.AppImage`

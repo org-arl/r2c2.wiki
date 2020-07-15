@@ -27,3 +27,5 @@ Estimated time: ~30m
 Credentials:
 * Username: `vagrant`
 * Password: `vagrant`
+
+See also https://github.com/ngyewch/ros2-desktop-vagrant/blob/master/dashing/README.md

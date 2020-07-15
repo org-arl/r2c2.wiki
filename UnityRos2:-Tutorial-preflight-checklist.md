@@ -1,3 +1,9 @@
+# Overview
+
+The following documents describe the steps to be performed prior to the tutorial.
+
+Estimated time required: ~2 hours
+
 # Common
 
 * Unity ID

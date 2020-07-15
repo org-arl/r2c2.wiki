@@ -1,6 +1,6 @@
 # Overview
 
-It can be difficult to develop ROS2 systems on operating systems other than Linux. This page describes how to set up a Vagrant-based desktop development environment in order to provide a more streamlined development experience.
+It can be difficult to develop ROS2 systems on operating systems other than Ubuntu. This page describes how to set up a Vagrant-based desktop development environment in order to provide a more streamlined development experience.
 
 On MacOS:
 * MacOS version compatibility issues:

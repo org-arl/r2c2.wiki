@@ -12,6 +12,8 @@
 
 # Steps
 
+Pre-flight checklist: https://github.com/org-arl/r2c2/wiki/UnityRos2:-Tutorial-preflight-checklist
+
 ## Start ROS2 nodes
 
 ### Ubuntu host only

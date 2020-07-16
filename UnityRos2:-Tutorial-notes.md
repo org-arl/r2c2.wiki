@@ -5,6 +5,11 @@
 * Ubuntu guest
     * Vagrant/VirtualBox-based Ubuntu guest set up via https://github.com/org-arl/r2c2/wiki/UnityRos2:-Tutorial-preflight-checklist-for-other-OS
 
+# Misc (TODO)
+
+* Slides with architecture diagrams
+    * https://docs.google.com/presentation/d/1M8d_1xZUJcZOhwTvM4J64CbsNHw09Dx6ZOiWyrXAg9s/edit?usp=sharing
+
 # Steps
 
 ## Start ROS2 nodes

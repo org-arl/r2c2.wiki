@@ -6,7 +6,7 @@ On MacOS:
 * MacOS version compatibility issues:
     * For example:
         * dashing (EOL May 2021) is only supported on MacOS Sierra (10.12, EOL October 2019)
-        * foxy (EOL May 2023) is only suported on MacOS Mojave (10.14, EOL September 2021)
+        * foxy (EOL May 2023) is only supported on MacOS Mojave (10.14, EOL September 2021)
     * While in certain cases code might compile on newer MacOS versions, there are cases where the code will not compile and support **WILL NOT** be provided (reinforced by responses by the main contributors to issues raised regarding compilation error on newer MacOS versions)
 * Homebrew dependency compatibility issues:
     * Homebrew does not have good support for versioning, it only supports the latest version.

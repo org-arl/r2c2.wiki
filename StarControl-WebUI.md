@@ -38,11 +38,10 @@ and communications section. The sensors and actuators are connected to microcont
 that section which contains the required software drivers and they log their data in a central
 logging server.
 
-### Hierarchical Multi-Agent Command and Control System for Autonomous
-Underwater Vehicles using Fjage and JC2
+### Hierarchical Multi-Agent Command and Control System for Autonomous Underwater Vehicles using Fjage and JC2
 
 It provides a multi-agent approach where mission, navigation and vehicle control tasks are
-allocated to individual software agents that are arranged in hierarchical order.\
+allocated to individual software agents that are arranged in hierarchical order.
 
 **Architecture** All agents are self-contained and have a uniform software interface to enable
 communication via messaging. The various agents and components used are (The are named

@@ -225,3 +225,28 @@ application automatically detects new subroutines using regex when the script is
 The UI displays a loader animation while the result is being fetched.
 
 ![scriptcontrolUI](images/scriptcontrolUI.png)
+
+#### Diagnostics 
+It displays the status and health of all the components of the AUV. There are
+3 indicators for each component: Online, Healthy and Data. The components that have
+errors are highlighted in red.
+
+![diagnosticsUI](images/diagnosticsUI.png)
+
+#### Sentuators 
+It displays all the sensors and actuators in the different components of the
+vehicle. The user can check the sentuator values to debug and view their status. The user
+must first select a component, and then click on a sensor or actuator to view its data.
+Some sentuators may not display data.
+
+![sentuatorsUI](images/sentuatorsUI.png)
+
+## Sequence Diagrams for Application
+
+* ![displayUI](images/displayUI.png)
+* ![missionOps](images/missionOps.png)
+* ![missionplanner](images/missionplanner.png)
+* ![scriptControl](images/scriptControl.png)
+
+## Behavioural Diagram for Application
+![behavioural](images/behavioural.png)

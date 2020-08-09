@@ -78,3 +78,53 @@ Furthermore, Fjage also allows the user to define services which is a set of mes
 that an agent can provide. Thus, if we have a pool of agents that provide the same service, we
 can request for an agent that provides the service and an available agent from the agent pool
 will be returned. This makes it easier to access certain messages.
+
+### Fjage JS Gateway
+The JS Gateway library enables browser-based web-applications to communicate with Fjage
+agents running in the AUV through web sockets. The Gateway communicates with the server
+that served the webpage, through the web sockets interface on the port specified. 
+
+### AUV Simulator
+The WebUI has been built with help of an AUV Simulator which hosts the WebUI at "ve-
+hicleIP:port" on a nodeJS server. The AUV simulator mimics an AUV, it accepts several
+commands like setting actuator values, running missions(eg: Operator Command Requests) and
+simulates sensor data by simulating the motion of an AUV. It accepts origin, geofence from a
+configuration file and uses them as a reference for calculating its position, motion. The simulator
+just like the vehicle contains various agents implemented using Fjage and provides packages
+of classes with methods that can be used to carry out various functions like retrieving vehicle
+status, mission status(by subscribing to services) and sending messages to vehicle agents to
+execute commands.
+
+## Requirements
+This project aims to develop a browser-based application with cloud support that can monitor
+the AUV as well as control it in case of emergencies.
+* Must have a map component that displays the location of the vehicle, geofence, mission
+points as well as the vehicle path.
+* The app should be able to connect to the vehicle using web-sockets over Wi-Fi.
+* App must display health and diagnostics of all the components of the vehicle.
+* Display logs for DSAAV and other units and enable filter functionality for them.
+* File upload and download for missions, configuration.
+* Easy and quick interface with hotkeys to view various parameters of the AUV and modify
+them to control the vehicle.
+* Enable editing of mission tasks
+* Display status and readings of all sensors and actuators.
+* Allow control of AUV using scripts that can be deployed in real time.
+* UI should be intuitive and quick to operate.
+
+## Use Cases
+* On starting the AUV, the operator must be able to see its current location on a map to
+verify its GPS readings as well as check the readiness of the vehicle and its components
+like the GSM modules.
+Chapter 1. Introduction 6
+* The operator opens different pages of the application in various windows that can be
+displayed on screen at once and can be used while using a terminal to control the AUV
+efficiently.
+* The AUV operator may need to take control of the AUV if there is an emergency, this
+is done quickly using keyboard shortcuts and sending messages to the captain to alter
+specific parameters of the vehicle like thrust, bearing, etc. Alternatively, in the case of
+emergencies, the operator executes sub-routines from a script that is uploaded to the AUV.
+* Before deploying the AUV into the water, the operator checks the health of each component
+and also verifies the readings from the sensors and actuators.
+* The operator may edit and upload a mission after the AUV has been deployed.
+* The operator uses the mission planner to add various mission tasks like lawnmower or
+loiter.

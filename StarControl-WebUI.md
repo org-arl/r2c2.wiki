@@ -128,3 +128,100 @@ and also verifies the readings from the sensors and actuators.
 * The operator may edit and upload a mission after the AUV has been deployed.
 * The operator uses the mission planner to add various mission tasks like lawnmower or
 loiter.
+
+# Design
+## Application Architecture
+
+![Software Architecture](images/softwareArch.png)
+
+The application is built using a Single Page Application (Client - downloaded by the browser
+from the server similar to a website) + Web API (Server in the vehicle that also contains the
+Fjage agents) model.
+
+The SPA is built using ReactJS. It is a component-based framework with components that
+manage their own state and update the UI when there is a change in state. Thus, this results in
+a smoother UI without needing to open any new web pages by just replacing one component
+with another. React has its own virtual DOM (Data object Model) that can be modified easily
+and the changes made to it are reflected in the actual browser DOM.<br>
+
+React primarily consists of JavaScript components (classes or functions) along with HTML tags
+for structure and base and CSS for styling the elements.<br>
+
+It also contains the Fjage JS Gateway script that is downloaded by the browser from the server
+that enables the UI to interact with the agents on the server side using messages through the
+gateway.<br>
+
+The Web API consists of various Fjage agents and services which expose particular requests that
+can be used to retrieve the necessary data or send data to control the behavior of the AUV.
+The Fjage agents are built using Java, Groovy and the DSAAV framework acts as a middleware
+(bridge) between different components of the AUV and the software agents. for example: the
+fjage agents and the sentuators)<br>
+
+## ReactJS Components
+Components for the main content: The main content displays the required data according to the
+tab selected. Using the React Router, we can display a particular component according to the
+URL. The options available are:
+
+#### Map 
+The map primarily displays the vehicle position, geofence, mission (whichever is
+selected) and the vehicle path. All of these can be toggled using the buttons. The map can
+be viewed offline and is rendered using the lea
+et library. Major features of the map UI:
+1. Buttons to open new browser windows to view the Dashboard, Diagnostics, Sentuators
+and script control components respectively. If a particular window is already open,
+the browser will bring it in focus instead of opening a duplicate one.
+2. The missions button opens a dropdown that allows the user to view, run mis-
+sions(allows user to run only those missions that have been saved to the vehicle
+successfully) The other buttons represent: center map, toggle geo-fence, toggle mis-
+sion points, toggle vehicle path respectively.
+3. Buttons to enable user to manually abort mission, send vehicle home and station
+keep respectively.
+4. Draw Geo-fence - Hides the UI layers of the map and allows user to edit the ge-
+ofence(clear, add, drag geo-fence points).
+5. Toggle the mission planner. It opens 2 panels: mission tree view panel on the left
+and and a mission leg panel on the right.
+6. The mission tree view panel displays all the missions and each mission can be
+expanded to show all the mission points inside. Each mission has buttons to save
+and discard changes, delete the mission. Each mission point can be clicked to display
+it's parameters on the mission leg panel. A mission point can also be deleted using
+a button. If a mission is edited by the user, an asterisk appears on that particular
+mission and user cannot run it until the changes are saved or discarded.
+7. The mission leg panel has 3 tabs: Property (to display the coordinates, and any other
+mission type specific properties), Parameters (displays a list of pre-defined parameters
+for each mission task/leg), Payload (displays a json object of the user-defined payload).
+The user can edit all the fields but changes are not saved to the vehicle unless the
+save button on the mission tree view panel is pressed.
+8. A marker to display the position of the vehicle on the map, it is followed by the path
+taken by the vehicle to reach the current position.
+9. Displays the mission points and also highlights the selected mission point (from the
+mission tree view panel). The user can add new mission points in-between 2 mission
+points or at the end. The mission points can also be dragged to change their position.
+10. Displays the current position of the vehicle in latitude, longitude as well as local
+coordinates.
+
+![mapUI](images/mapUI.png)
+
+#### Dashboard 
+It contains a series of gauges that display various parameters from the vehicle
+status. The components were created using the d3 js library and made into react components
+so that they can easily be duplicated.The gauges are periodically updated as and when the
+application receives a message from the VEHICLESTATUS topic. The message contains
+the new values for each parameter. There 3 variations of the gauge component:
+* Gauge Component
+* Bearing Component
+* Roll/Pitch Component
+The Roll, Pitch and Bearing components have minor variations like having a complete
+circle, different dial values, different pointers and depictions of the vehicle on the gauges.
+
+![dashboardUI](images/dashboardUI.png)
+
+#### Script Control 
+It enables the user to control the AUV's behavior by uploading and running
+sub-routines from a script. It contains a text box that can be to view/edit the script. The
+interface provides buttons to GET the script stored in the vehicle, PUT/Upload changed
+script to the vehicle, a dropdown to select the subroutine from the script and a RUN
+button to run the subroutine. The result is displayed in another text box below it. The
+application automatically detects new subroutines using regex when the script is uploaded.
+The UI displays a loader animation while the result is being fetched.
+
+![scriptcontrolUI](images/scriptcontrolUI.png)

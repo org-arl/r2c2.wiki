@@ -9,6 +9,7 @@ DSAAV provides a control peer-to-peer communication architecture. It spreads the
 traffic across all processes and databases. It has a central configuration database. It does not
 require TCP/IP, thus it is light weight and can be implemented over Ethernet.
 DSAAV has a four-layer architecture:
+<br>
 ![dsaav](images/dsaav.png)
 
 The RPC (Remote Procedure Call) Framework enables executing a procedure residing in a
@@ -47,19 +48,19 @@ allocated to individual software agents that are arranged in hierarchical order.
 communication via messaging. The various agents and components used are (The are named
 and function similar to positions on a submarine):
 
-**Captain**- controls execution of missions and operator commands,
-**Signaling officer**- Decodes messages and used for external communication,
-**Safety Officer**- enforces Geofence and detects anomalies from a health monitor,
+**Captain**- controls execution of missions and operator commands,<br>
+**Signaling officer**- Decodes messages and used for external communication,<br>
+**Safety Officer**- enforces Geofence and detects anomalies from a health monitor,<br>
 **Backseat Driver**- Generates mission points using sensor data and interacts with payload
-modules,
+modules,<br>
 **Executive Officer**- Communicates with navigator and Pilot to transfer points for waypoint
-navigation,
-**Navigator**- does Path planning using waypoints,
+navigation,<br>
+**Navigator**- does Path planning using waypoints,<br>
 **Health Monitor**- The sensor and actuator drivers implement a monitor that analyzed the
-incoming data from them,
-**Pilot**- Converts waypoints to primitive vehicle control,
-**Lookout**- Analyses data from sonar for obstacle detection,
-**Mission Files**- contains mission points and mission tasks
+incoming data from them,<br>
+**Pilot**- Converts waypoints to primitive vehicle control,<br>
+**Lookout**- Analyses data from sonar for obstacle detection,<br>
+**Mission Files**- contains mission points and mission tasks<br>
 
 ![jc2Agents](images/jc2Agents.png)
 
